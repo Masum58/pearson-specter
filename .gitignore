@@ -1,0 +1,16 @@
+# Environments
+venv/
+.env
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+
+# Local Databases
+qdrant_data/
+
+# AI Assistant Logs
+.gemini/
